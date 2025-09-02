@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N S Cricket Coaching Club</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">🏏 N S Cricket Coaching Club</div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#" id="loginToggle">Login</a></li>
+                <li><a href="#" id="registerToggle">Register</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home-section">
+
+            <h1>Welcome to Cricket Coaching Club</h1>
+            <p>Enjoy the game and chase your dreams. Dreams do come true!</p>
+            <img src="images/home.jpg.png" alt="Cricket action" class="responsive-img">
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h1>About Us</h1>
+            <p>We offer professional cricket coaching, fostering skill development, teamwork, and fitness for all aspiring cricketers </p>
+            <img src="images/about.jpg.png" alt="About Us" class="responsive-img">
+        </section>
+
+        <!-- Facilities Section -->
+        <section id="facilities" class="facilities-section">
+            <h2>Our Facilities</h2>
+            <div class="facility">
+                <img src="images/coaching.jpg.png" alt="Professional Coaching">
+                <h3>Professional Coaching</h3>
+                <p>Learn from experienced coaches and improve your skills.</p>
+            </div>
+            <div class="facility">
+                <img src="images/fitness.jpg.png" alt="Fitness Training">
+                <h3>Fitness Training</h3>
+                <p>Our fitness training program focuses on strength, agility, endurance,and injury prevention,ensuring peak performance for every cricketer.</p>
+            </div>
+            <div class="facility">
+                <img src="images/simulation.jpg.png" alt="Match Simulation">
+                <h3>Match Simulation</h3>
+                <p>Our match simulation sessions replicate real game scenarios,helping players improve strategies,skills and decision-making under match pressure.</p>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="reviews-section">
+            <h2>What Our Students Say</h2>
+            <div class="reviews-container">
+                <div class="review">
+                    <img src="images/person1.jpg.png" alt="Deepak Chahar">
+                    <h3>Deepak Chahar</h3>
+                    <p>"The club , and the facilities are top-notch. I've improved my game significantly the reason behind it is NS coaching Club!"</p>
+                </div>
+                <div class="review">
+                    <img src="images/person2.jpg.png" alt="Manoj Bhandaje">
+                    <h3>Manoj Bhandaje</h3>
+                    <p>"Joining this club was the best decision for my cricket career. The Fitness Trainings are incredible!"</p>
+                </div>
+                <div class="review">
+                    <img src="images/person3.jpg.png" alt="Shreyanka Patil">
+                    <h3>Shreyanka Patil</h3>
+                    <p>"The Coaching staff is the main reason where I'm and I'm glad to say I'm Player from NS coaching club"</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us for more info</p>
+            <div class="contact-info">
+                <p><strong>Address:</strong> #60 Nagasandra, Doddaballapur Banglore Karnataka India</p>
+                <p><strong>Email:</strong> NScricketcoachingclub.@gmailcom</p>
+                <p><strong>Phone:</strong> +91 2001262216</p>
+            </div>
+            <div class="map-container">
+                <h3>Our Location</h3>
+
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62127.66560869914!2d77.44029437921317!3d13.28924610248608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb1defd3b71a149%3A0x844ed18812198f84!2sNagasandra%2C%20Karnataka%20561203!5e0!3m2!1sen!2sin!4v1732871218832!5m2!1sen!2sin"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+            </div>
+        </section>
+    </main>
+
+    </section>
+    </main>
+
+    <!-- Login Sidebar -->
+    <aside id="loginSidebar" class="login-sidebar">
+        <div class="sidebar-header">
+            <h2>Login</h2>
+            <button id="closeLoginSidebar" class="close-btn">&times;</button>
+        </div>
+        <form id="loginForm">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </aside>
+
+    <!-- Register Sidebar -->
+    <aside id="registerSidebar" class="register-sidebar">
+        <div class="sidebar-header">
+            <h2>Register</h2>
+            <button id="closeRegisterSidebar" class="close-btn">&times;</button>
+        </div>
+        <form id="registerForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="5" required>
+
+            <label for="mobile">Mobile Number:</label>
+            <input type="tel" id="mobile" name="mobile" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="level">Cricket Level:</label>
+            <select id="level" name="level" required>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <label for="facility">Facility:</label>
+            <select id="facility" name="facility" required>
+                <option value="Professional Coaching">Professional Coaching</option>
+                <option value="Fitness Training">Fitness Training</option>
+                <option value="Match Simulation">Match Simulation</option>
+            </select>
+
+            <label for="cost">Cost (in Rs):</label>
+            <input type="number" id="cost" name="cost" min="1000" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </aside>
+
+    <footer>
+        <p>&copy; N S Cricket Coaching Club since 2020. All rights reserved
+
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
